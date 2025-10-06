@@ -1,0 +1,136 @@
+@font-face {
+  font-family: 'CursedTimer';
+  src: 
+    url('CursedTimerUlil-Aznm.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+
+
+
+
+
+body {
+    margin: 0;
+    text-align: center;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    background-color: #1B244A;
+   align-items: center;
+   border: 1px solid #1B244A;
+   margin: auto;
+   margin-top: 250px;
+
+   width: 575px;
+    height: 385px;
+
+}
+
+.home, .guest {
+    
+    
+    padding: 40px 60px;
+    border-radius: 12px;
+    text-align: center;
+    display: flex;           
+    flex-direction: column; 
+    justify-content: center; 
+    align-items: center;     
+    min-width: 180px;
+}
+
+
+
+h3 {
+    font-family: Verdana;
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 35.89px;
+    letter-spacing: 0%;
+    text-align: center;
+    color: white;
+   padding-bottom: auto;
+   padding-top: 250px;
+    margin-bottom: 0;
+
+}
+
+
+
+#points {
+    display: flex;
+    font-family: "CursedTimer", sans-serif;
+    font-weight: 400;
+    font-size: 90px;
+    text-align: center;
+    margin-bottom: 350px;
+    color: #F94F6D;
+    justify-content: center;
+    margin-top: 20px;
+    background-color: #080001 ;
+    padding: 25px 50px 1px 50px;
+    border-radius: 5px;
+
+}
+
+.buttons {
+   
+}
+
+.buttons button {
+    display: flex;
+    flex-direction: column;
+    color: #9AABD8;
+    align-items: center;
+    margin-bottom: 20px;
+    background-color: #1B244A;
+    border: 1px solid #9AABD8;
+    font-family: "CursedTimer", sans-serif;
+    
+
+
+}
+
+.buttons button:hover {
+    background: #9AABD8;
+    color: #1B244A;
+    box-shadow: #080001 5px 5px 5px;
+}
+
+.guest-buttons {
+    display: flex;
+    flex-direction: row;
+    color: #9AABD8;
+    align-items: center;
+    border-radius: 5px;
+    justify-content: center;
+    gap: 31px;
+    position: absolute;
+    bottom: 39vh;
+    left: 58vh;
+    
+}
+
+.home-buttons {
+    display: flex;
+    flex-direction: row;
+    color: #9AABD8;
+    align-items: center;
+    border-radius: 5px;
+    justify-content: center;
+    gap: 31px;
+    position: absolute;
+    bottom: 39vh;
+    left: 25vh;
+}
+
+
+
+
+
+
